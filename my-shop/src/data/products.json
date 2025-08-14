@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "אוזניות אלחוטיות Pro",
+    "description": "אוזניות True Wireless עם ביטול רעשים מתקדם.",
+    "price": "₪799",
+    "images": [
+      "/public/images/airpods1.webp",
+      "/public/images/airpods2.webp"
+    ],
+    "categoryId": 1
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone 16",
+    "description": "עם הגנת פרטיות פורצת דרך, המכשיר מעניק לכם שקט נפשי שאף אחד אחר לא יוכל לגשת לנתונים שלכם ",
+    "price": "₪5,999",
+    "images": [
+      "/public/images/iphone_16.jpg",
+      "/public/images/iphone_162.jpg"
+    ],
+    "categoryId": 2
+  },
+  {
+    "id": 3,
+    "name": "מחשב נייד Lenovo IdeaPad Slim 3 15IRH8",
+    "description": "מחשב נייד IdeaPad Slim 3i Gen 8 מתוכנן בחוזקה ואידיאלי לעבודה בדרכים, ללימודים או לבידור.",
+    "price": "₪3,990",
+    "images": [
+      "/public/images/laptop_lenovo1.avif",
+      "/public/images/laptop_lenovo2.webp"
+    ],
+    "categoryId": 3
+  },
+  {
+    "id": 4,
+    "name": "מחשב נייד גיימינג Lenovo LOQ 15IRX9 - 83DV00CCIV ",
+    "description": "SSD 16GB RAM - צבע אפור שלוש שנות אחריות יבואן הרשמי",
+    "price": "₪5,499",
+    "images": [
+      "/public/images/laptop_lenovo3.webp",
+      "/public/images/laptop_lenovo4.webp"
+    ],
+    "categoryId": 3
+  },
+  {
+    "id": 5,
+    "name": "apple watch se",
+    "description": "שעון חכם Apple Watch SE GPS 40mm Space Grey Aluminium Case with Midnight",
+    "price": "₪999",
+    "images": [
+      "/public/images/apple1.jpg",
+      "/public/images/apple2.webp"
+    ],
+    "categoryId": 2
+  },
+  {
+    "id": 6,
+    "name": "אוזניות אלחוטיות Bose QuietComfort TWS ANC IPX4",
+    "description": "תיהנו מחוויית האזנה עשירה ומספקת שקולעת בכל התווים הנכונים",
+    "price": "₪749",
+    "images": [
+      "/public/images/boss1.avif",
+      "/public/images/boss2.avif"
+    ],
+    "categoryId": 1
+  },
+  {
+    "id": 7,
+    "name": "סמארטפון Samsung Galaxy A56 5G 256GB 8GB RAM",
+    "description": "צבע ורוד בהיר שנה אחריות יבואן רשמי",
+    "price": "₪1699",
+    "images": [
+      "/public/images/galaxy1.avif",
+      "/public/images/galaxy2.webp"
+    ],
+    "categoryId": 2
+  },
+  {
+    "id": 8,
+    "name": "שעון חכם Samsung Galaxy Watch Ultra SM-L705  47mm",
+    "description": "במצב חיסכון בסוללה תוכלו להנות מעד 100 שעות שימוש ובמצב אימון עד 48 שעות",
+    "price": "₪1599",
+    "images": [
+      "/public/images/galaxy_watch.avif",
+      "/public/images/galaxywatch2.avif"
+    ],
+    "categoryId": 2
+  }
+]
